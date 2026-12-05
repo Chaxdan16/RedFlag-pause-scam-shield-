@@ -1,0 +1,8 @@
+{
+  "name": "SCAMGUARD AI",
+  "description": "AI-powered cybersecurity assistant that detects suspicious SMS and WhatsApp messages during the approach stage before users lose money or personal data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
