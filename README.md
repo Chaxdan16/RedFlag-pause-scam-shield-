@@ -1,4 +1,4 @@
-# SCAMGUARD AI
+# REDFLAG
 
 **Fraud Shield — Fighting AI-Powered Scams (APPROACH Stage)**
 
