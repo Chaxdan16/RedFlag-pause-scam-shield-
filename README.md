@@ -2,7 +2,7 @@
 
 **Fraud Shield — Fighting AI-Powered Scams (APPROACH Stage)**
 
-SCAMGUARD AI is a modern, accessible cybersecurity web application designed to help everyday users—especially elderly family members and students—detect suspicious **SMS and WhatsApp messages** during the **approach stage**, before they tap malicious links, reveal one-time passcodes (OTPs), or send money.
+ REDFLAG AI is a modern, accessible cybersecurity web application designed to help everyday users—especially elderly family members and students—detect suspicious **SMS and WhatsApp messages** during the **approach stage**, before they tap malicious links, reveal one-time passcodes (OTPs), or send money.
 
 ---
 
